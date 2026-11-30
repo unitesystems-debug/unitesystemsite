@@ -154,10 +154,10 @@
                     @if($siteTjcBadge['enabled'] ?? false)
                         @if($siteTjcBadge['link'] ?? false)
                             <a href="{{ $siteTjcBadge['link'] }}" target="_blank" rel="noopener" title="The Joint Commission — National Quality Approval">
-                                <img src="{{ $siteTjcBadge['url'] }}" alt="The Joint Commission Gold Seal of Approval — National Quality Approval" class="h-24 w-24 sm:h-32 sm:w-32 rounded-full">
+                                <img src="{{ $siteTjcBadge['url'] }}" alt="The Joint Commission Gold Seal of Approval — National Quality Approval" class="h-32 w-32 sm:h-40 sm:w-40 rounded-full">
                             </a>
                         @else
-                            <img src="{{ $siteTjcBadge['url'] }}" alt="The Joint Commission Gold Seal of Approval — National Quality Approval" class="h-24 w-24 sm:h-32 sm:w-32 rounded-full">
+                            <img src="{{ $siteTjcBadge['url'] }}" alt="The Joint Commission Gold Seal of Approval — National Quality Approval" class="h-32 w-32 sm:h-40 sm:w-40 rounded-full">
                         @endif
                     @endif
                 </div>
