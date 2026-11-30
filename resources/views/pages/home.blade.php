@@ -307,10 +307,7 @@
         <div class="relative" data-animate style="--animate-delay: 0.15s">
             @foreach($testimonials as $i => $item)
                 <div x-show="active === {{ $i }}" x-transition:enter="transition ease-out duration-500" x-transition:enter-start="opacity-0 translate-y-3" x-transition:enter-end="opacity-100 translate-y-0" class="rounded-2xl border border-line bg-white shadow-xl p-8">
-                    @if($item->featured)
-                        <span class="inline-flex items-center rounded-full bg-red-tint text-brand-red-deep text-xs font-semibold px-3 py-1">Placeholder — replace with a verified testimonial</span>
-                    @endif
-                    <span class="mt-4 block h-1 w-10 rounded-full bg-brand-red-deep"></span>
+                    <span class="block h-1 w-10 rounded-full bg-brand-red-deep"></span>
                     <p class="mt-4 font-serif text-xl text-navy leading-snug">&ldquo;{{ $item->body }}&rdquo;</p>
                     <div class="mt-6 flex items-center gap-3">
                         <span class="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-navy text-white text-sm font-semibold">{{ \Illuminate\Support\Str::of($item->title)->explode(' ')->map(fn ($w) => mb_substr($w, 0, 1))->take(2)->implode('') }}</span>
